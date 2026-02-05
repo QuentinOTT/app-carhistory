@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "app-carhistory",
+    "slug": "app-carhistory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carhistory.app"
+    },
+    "android": {
+      "package": "com.carhistory.app"
+    },
+    "scheme": "app-carhistory",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
+
